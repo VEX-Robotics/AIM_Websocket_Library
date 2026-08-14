@@ -1962,6 +1962,7 @@ class AiVision():
             if ai_object_list[item].type ==  _ObjectTypeMask.tagObject:
                 ai_object_list[item].tag.x = (objects["items"][item]["x0"],objects["items"][item]["x1"],objects["items"][item]["x2"],objects["items"][item]["x3"])
                 ai_object_list[item].tag.y = (objects["items"][item]["y0"],objects["items"][item]["y1"],objects["items"][item]["y2"],objects["items"][item]["y3"])
+                ai_object_list[item].angle = objects["items"][item]["angle"]
 
             ai_object_list[item].rotation = ai_object_list[item].angle
             ai_object_list[item].area = ai_object_list[item].width * ai_object_list[item].height
